@@ -1,0 +1,4 @@
+Model,Accuracy(%),Correct/Total,Total Params(M),Trainable Params(M)
+VGG16,99.51,614/617,134.5,134.5
+AlexNet,98.87,610/617,57.24,57.24
+ResNet18,96.6,596/617,11.21,11.21
